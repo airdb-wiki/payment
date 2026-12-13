@@ -1,0 +1,140 @@
+{
+  "title": "Airdb®  - Payment",
+  "description": "全球多轨统一支付编排、不可篡改复式清结算账本与全栈合规风控平台架构文档",
+  "base": "/payment/",
+  "github": "https://github.com/airdb-wiki/payment",
+  "lang": "zh-CN",
+  "localeLabel": "简体中文",
+  "docsDir": "docs",
+  "sidebar": [
+    {
+      "label": "Payment 总览",
+      "link": "/"
+    },
+    {
+      "label": "快速上手与验收",
+      "items": [
+        {
+          "label": "首笔多轨收款与账本核验",
+          "slug": "guides/quickstart"
+        },
+        {
+          "label": "幂等防重扣与 Webhook 验收",
+          "slug": "guides/idempotency-and-webhooks"
+        },
+        {
+          "label": "多币种精度与锁汇验收",
+          "slug": "guides/multi-currency-and-fx"
+        },
+        {
+          "label": "日终三方对账与差错演练",
+          "slug": "guides/reconciliation-acceptance"
+        },
+        {
+          "label": "KYB、AML 与链上 KYT 评审",
+          "slug": "guides/kyc-aml-and-kyt-review"
+        },
+        {
+          "label": "银行双向 mTLS 与自签证书接入",
+          "slug": "guides/channel-mtls-and-self-signed-certs"
+        }
+      ]
+    },
+    {
+      "label": "总体架构与核心编排",
+      "items": [
+        {
+          "label": "全球支付标杆与架构取舍",
+          "slug": "01-references-and-global-landscape"
+        },
+        {
+          "label": "总体六层与双域架构",
+          "slug": "02-overall-architecture"
+        },
+        {
+          "label": "统一意图模型、幂等与智能路由",
+          "slug": "03-domain-model-idempotency-and-routing"
+        }
+      ]
+    },
+    {
+      "label": "五大全球支付轨道",
+      "items": [
+        {
+          "label": "国际银行卡、PCI Vault 与 3DS2",
+          "slug": "04-card-acquiring-pci-and-3ds2"
+        },
+        {
+          "label": "全球银行网、RTP 与虚拟户 vIBAN",
+          "slug": "05-bank-rails-rtp-and-open-banking"
+        },
+        {
+          "label": "移动支付、数字钱包与 BNPL",
+          "slug": "06-mobile-wallets-and-superapps"
+        },
+        {
+          "label": "数字人民币 (e-CNY) 与智能合约",
+          "slug": "07-ecny-digital-rmb-architecture"
+        },
+        {
+          "label": "加密货币与合规稳定币收付",
+          "slug": "08-crypto-and-stablecoin-rails"
+        }
+      ]
+    },
+    {
+      "label": "财资、账本与网络合规底座",
+      "items": [
+        {
+          "label": "跨境锁汇 FX、代付与多方分账",
+          "slug": "09-fx-treasury-and-payouts"
+        },
+        {
+          "label": "不可篡改复式账本与三方对账",
+          "slug": "10-double-entry-ledger-and-reconciliation"
+        },
+        {
+          "label": "反欺诈、KYB/AML 与链上 KYT",
+          "slug": "11-risk-antifraud-aml-and-compliance"
+        },
+        {
+          "label": "可观测性、可靠 Webhook 与容灾",
+          "slug": "12-observability-webhooks-and-ops"
+        },
+        {
+          "label": "单 IP 白名单、金融认证与 SFTP/FTP",
+          "slug": "13-network-ip-whitelist-auth-and-file-gateway"
+        }
+      ]
+    },
+    {
+      "label": "参考手册与排障指南",
+      "items": [
+        {
+          "label": "按症状故障分诊",
+          "slug": "guides/triage"
+        },
+        {
+          "label": "五大轨道能力与币种精度矩阵",
+          "slug": "reference/rail-capability-matrix"
+        },
+        {
+          "label": "核心领域模型与状态机参考",
+          "slug": "reference/payment-models-and-state-machines"
+        },
+        {
+          "label": "统一状态码与渠道拒付字典",
+          "slug": "reference/decline-and-reason-codes"
+        },
+        {
+          "label": "全球收单与渠道排障手册",
+          "slug": "runbook-payin-and-channel-troubleshooting"
+        },
+        {
+          "label": "复式账本与对账差错排障手册",
+          "slug": "runbook-ledger-and-reconciliation"
+        }
+      ]
+    }
+  ]
+}

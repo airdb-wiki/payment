@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="55%" stop-color="#132247"/>
+      <stop offset="100%" stop-color="#0E2F44"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="14" y1="18" x2="50" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="settle" x1="18" y1="34" x2="48" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#bg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="13" y="17" width="38" height="30" rx="6" stroke="url(#rail)" stroke-width="3"/>
+  <path d="M13 26H51" stroke="url(#rail)" stroke-width="2.8"/>
+  <circle cx="21" cy="36" r="3" fill="#38BDF8"/>
+  <path d="M28 37L34 42L45 31" stroke="url(#settle)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
